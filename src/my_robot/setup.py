@@ -21,7 +21,7 @@ setup(
     zip_safe=True,
     maintainer='portfolio',
     maintainer_email='maintainer@example.com',
-    description='ROS2 TurtleBot3 simulation package with YOLO and BLIP vision-language nodes',
+    description='ROS2 autonomous patrol robot simulation with Nav2, YOLO, and BLIP vision-language nodes',
     license='Apache-2.0',
     tests_require=['pytest'],
     entry_points={

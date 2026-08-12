@@ -3,7 +3,7 @@
 <package format="3">
   <name>my_robot</name>
   <version>0.0.0</version>
-  <description>ROS2 TurtleBot3 simulation package with camera, LiDAR, YOLO, and BLIP-based vision-language nodes.</description>
+  <description>ROS2 autonomous patrol robot simulation package with Nav2, SLAM, LiDAR visualization, YOLO, and BLIP-based vision-language nodes.</description>
   <maintainer email="maintainer@example.com">portfolio</maintainer>
   <license>Apache-2.0</license>
 
