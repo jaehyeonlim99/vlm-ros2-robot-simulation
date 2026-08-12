@@ -1,0 +1,38 @@
+# ROS2 / colcon
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local runtime files
+.ros/
+.gazebo/
+.rviz2/
+.cache/
+.config/
+.local/
+
+# Model weights and generated data
+*.pt
+*.pth
+*.onnx
+*.engine
+runs/
+outputs/
+
+# Temporary backups
+*.backup
+*.old
+*.original
